@@ -1,0 +1,6 @@
+{
+  "name": "Author Studio",
+  "description": "AI-powered novel workspace and book authoring studio with chapter planning, manuscript drafting, knowledge base lore, AI critiques, and EPUB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
